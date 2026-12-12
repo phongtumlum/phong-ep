@@ -1,5 +1,40 @@
 [
  {
+  "id": 1120,
+  "price": 16000000,
+  "price_max": 16000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Hai Bà Trưng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Hai Bà Trưng Quận 3\n301 trống sẵn vào được liền nhé mọi người giá thuê 16 triệu.\nMọi người chào khách giúp chị nhé.\nCó nhận khách ngắn hạn từ 4 tháng.",
+  "images": [
+   "data/img/hd_b140ccbb63f97e73.jpg",
+   "data/img/hd_9dc062e1e8ad0148.jpg",
+   "data/img/hd_fe0ad32f4abbbcc4.jpg",
+   "data/img/hd_63f03267501c02ef.jpg",
+   "data/img/hd_c0834d469eb24154.jpg",
+   "data/img/hd_5253f8c2cfb05577.jpg",
+   "data/img/hd_f4e9f20e6c0f3378.jpg",
+   "data/img/hd_7123408bc9e5810e.jpg",
+   "data/img/2c5002e4d65d5bb3.jpg"
+  ],
+  "videos": [],
+  "updated": 1797117439
+ },
+ {
   "id": 1117,
   "price": 5300000,
   "price_max": 5300000,
